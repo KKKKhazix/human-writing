@@ -8,7 +8,7 @@
     {
       "name": "human-writing",
       "description": "活人感写作。让 AI 写的中文读起来像一个具体的人在说话，写作、改稿和去 AI 味都能用。",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "source": "./",
       "strict": false,
       "skills": [

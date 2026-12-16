@@ -2,6 +2,12 @@
 
 这个仓库发布一个中文写作 Skill「活人感写作」，Skill 本体在 `human-writing/`，用户经插件市场、Release 或直接复制这个文件夹安装。先读 README 和 [CHANGELOG.md](CHANGELOG.md)。
 
+## 环境
+
+- Python 3.13，测试只用标准库，不需要安装依赖。
+- `gh` CLI 已登录有仓库权限的账号，用来列 PR、Issue 和批准 CI。
+- CI 跑在 Ubuntu 上，配置见 [Validate](.github/workflows/validate.yml)。
+
 ## 改动和发版
 
 - 版本号写在五处：`human-writing/VERSION`、`human-writing/SKILL.md` 的标题、`CHANGELOG.md` 最新一节的标题、`.claude-plugin/marketplace.json` 的 `version`、README 的「<版本> 改了什么」。前四处由 `tests/test_package.py` 核对，README 那处靠人看。
@@ -9,7 +15,7 @@
 - 改了 `references/revision.md` 里的硬禁词、硬停词或模型路标，`scripts/check_prose.py` 跟着改，测试核对两边一字不差。改了规则，再看蒸馏版 `dist/human-writing-lite.md` 要不要跟着改。
 - README 要过仓库自己的检查脚本，测试会对它跑 `check_prose.py`。
 - 只改 README、AGENTS.md、测试或 CI 的，不升版本，不发 Release。
-- 检查以 GitHub 上的 [Validate](.github/workflows/validate.yml) 为准，它在 Ubuntu 上用 Python 3.13 跑。
+- 检查以 GitHub 上的 [Validate](.github/workflows/validate.yml) 为准，它在 Ubuntu 上用 Python 3.13 跑。本地跑同一套测试用 `python3 -B -m unittest discover -s tests -v`。
 
 ## 社区 PR 和 Issue
 
