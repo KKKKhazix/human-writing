@@ -72,6 +72,13 @@ Codex         ~/.agents/skills/human-writing/
 
 聊天窗口装不了 Skill，就用[蒸馏版](./human-writing/dist/human-writing-lite.md)。把它整段贴进去，跟在写作需求后面。
 
+## 1.2.1 改了什么
+
+这一版给 SKILL.md 补了一个材料不足时的处理示例，维护文档里的测试命令和运行环境也一起写全了。完整变更见 [CHANGELOG.md](./CHANGELOG.md)。
+
+- SKILL.md 加了一个示例，演示用户只给三条抽象想法、要求直接写一千五百字时，先查公开材料，查完仍然不足五件就写六百字左右的短答，不拿重复解释凑字数。
+- AGENTS.md 补上本地测试命令 `python3 -B -m unittest discover -s tests -v` 和运行环境说明。
+
 ## 1.2.0 改了什么
 
 这一版基本都在处理大家提的反馈，合进了 Shann5、qshanx 和 TZPlus 的 PR，谢谢他们。
