@@ -4,7 +4,7 @@
 
 ## 改动和发版
 
-- 版本号写在五处：`human-writing/VERSION`、`human-writing/SKILL.md` 的标题、`CHANGELOG.md` 最新一节的标题、`.claude-plugin/marketplace.json` 的 `version`、README 的「<版本> 改了什么」。前四处由 `tests/test_package.py` 核对，README 那处靠人看。
+- 版本号写在五处：`human-writing/VERSION`、`human-writing/SKILL.md` 的标题、`CHANGELOG.md` 最新一节的标题、`.claude-plugin/marketplace.json` 的 `version`、README 的「<版本> 改了什么」。由 `tests/test_package.py` 一起核对。
 - 改了 `human-writing/` 里的内容就升版本（修正加第三位，新能力加第二位），可以推在对方分支上一起合。CHANGELOG 新加一节，贡献者的名字写在对应条目后的括号里。进了 main 再照上一版 Release 发新版：附只含 `human-writing/` 文件夹的 `human-writing-<版本>.zip` 和 `SHA256SUMS`，说明照上一版的写法。
 - 改了 `references/revision.md` 里的硬禁词、硬停词或模型路标，`scripts/check_prose.py` 跟着改，测试核对两边一字不差。改了规则，再看蒸馏版 `dist/human-writing-lite.md` 要不要跟着改。
 - README 要过仓库自己的检查脚本，测试会对它跑 `check_prose.py`。

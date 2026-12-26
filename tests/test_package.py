@@ -59,6 +59,8 @@ class SkillMetadataTests(unittest.TestCase):
         marketplace = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
         self.assertEqual(heading.group(1), version)
         self.assertEqual(changelog.group(1), version)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(re.findall(r"^## (\d+\.\d+\.\d+) 改了什么$", readme, re.MULTILINE), [version])
         self.assertEqual(marketplace["plugins"][0]["version"], version)
 
     def test_marketplace_points_at_the_skill(self):
